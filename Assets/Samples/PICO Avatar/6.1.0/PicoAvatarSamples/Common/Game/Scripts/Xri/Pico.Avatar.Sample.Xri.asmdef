@@ -1,0 +1,14 @@
+{
+    "name": "Pico.Avatar.Sample.Xri",
+    "references": [
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "autoReferenced": true,
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "XRI_300"
+        }
+    ]
+}
